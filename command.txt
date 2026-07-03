@@ -1,0 +1,7 @@
+# one time for each project
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/mushfiqkhan2007-eng/project1.git
+git push -u origin main
